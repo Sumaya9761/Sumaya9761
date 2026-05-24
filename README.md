@@ -1,16 +1,22 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**Sumaya9761/Sumaya9761** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MS Data Science @ Florida Polytechnic University 
 
-Here are some ideas to get you started:
+🔬 Research Assistant building multimodal GNN + explainable AI systems for biomedical AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Focus: Machine Learning · Deep Learning · Graph Neural Networks · Explainable AI · NLP
+
+
+📍 Stillwater, OK, US 
+
+### 🧰 Tech Stack
+
+**Languages:** Python, R, SQL, JavaScript, C
+
+**ML/DL:** PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers
+
+**Data:** pandas, NumPy, PySpark · Tableau, Power BI · PCA, t-SNE
+
+**Tools:** Git, Docker, AWS, Linux/Bash, Jupyter, Google Colab
+
+
