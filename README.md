@@ -2,7 +2,6 @@
 
 🎓 MS Data Science @ Florida Polytechnic University 
 
-🔬 Research Assistant building multimodal GNN + explainable AI systems for biomedical AI
 
 🧠 Focus: Machine Learning · Deep Learning · Graph Neural Networks · Explainable AI · NLP
 
